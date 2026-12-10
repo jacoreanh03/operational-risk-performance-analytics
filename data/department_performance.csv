@@ -1,0 +1,13 @@
+department,month,budget,actual_spend,units_processed,incidents
+Finance,2026-10,42000,40500,1850,2
+Operations,2026-10,68000,70200,4200,8
+Information Technology,2026-10,35000,32900,2100,3
+Human Resources,2026-10,22000,20500,950,1
+Finance,2026-11,43000,42100,1920,1
+Operations,2026-11,69000,66500,4380,5
+Information Technology,2026-11,36000,35400,2180,2
+Human Resources,2026-11,22000,22400,980,2
+Finance,2026-12,44000,44600,2010,3
+Operations,2026-12,70000,73500,4510,9
+Information Technology,2026-12,37000,34800,2290,2
+Human Resources,2026-12,23000,21900,1020,1
